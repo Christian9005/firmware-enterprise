@@ -1,0 +1,25 @@
+# Build directories
+build/
+cmake-build-*/
+
+# ESP-IDF managed components
+managed_components/
+dependencies.lock
+
+# SDK configuration
+sdkconfig
+sdkconfig.old
+
+# IDE files
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/.name
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env.local
